@@ -1,4 +1,4 @@
-# dp-monitoring-eq13-note# Note on Pure DP Monitoring and Unconditional Negativity in Gravitationally Induced Entanglement
+# Note on Pure DP Monitoring and Unconditional Negativity in Gravitationally Induced Entanglement
 
 > **Status:** Unreviewed independent technical note and numerical verification draft (December 2026). This repository is **not** a peer-reviewed publication.  
 > **AI Assistance Disclosure:** Large language model tools were used to assist with literature cross-checking, symbolic/numerical code drafting, and formatting. All mathematical steps and numerical outputs listed below were verified via Python/NumPy execution.
